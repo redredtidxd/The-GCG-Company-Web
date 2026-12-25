@@ -1,3 +1,4 @@
+import { REDAI_WEB_URL } from '../../config.mjs';
 import { esc, pageHead, statusTag, sectionLabel, arrowSvg, nextLinks } from '../components.mjs';
 
 export function renderProjects(ctx) {
@@ -6,10 +7,10 @@ export function renderProjects(ctx) {
   const dir = p.directory;
   const total = dir.rows.length;
 
-  const counts = { active: 0, development: 0, planned: 0, archived: 0 };
+  const counts = { active: 0, alpha: 0, development: 0, planned: 0, archived: 0 };
   dir.rows.forEach((row) => { counts[row.status] += 1; });
 
-  const filterButtons = ['all', 'active', 'development', 'planned', 'archived'].map((key) => {
+  const filterButtons = ['all', 'active', 'alpha', 'development', 'planned', 'archived'].map((key) => {
     const isAll = key === 'all';
     const count = isAll ? total : counts[key];
     const label = isAll ? dir.allLabel : t.statusLabels[key];
@@ -18,17 +19,22 @@ export function renderProjects(ctx) {
 
   const initialResult = dir.resultTemplate.replace('{shown}', total).replace('{total}', total);
 
-  const projectRows = dir.rows.map((row) => `<article class="project-row" data-status="${row.status}" data-reveal>
+  const projectRows = dir.rows.map((row) => {
+    const href = row.external ? REDAI_WEB_URL : r(row.page, row.hash);
+    const externalAttrs = row.external ? ' target="_blank" rel="noopener noreferrer"' : '';
+    const externalNote = row.external ? `<span class="sr-only"> (${esc(t.ui.externalSite)})</span>` : '';
+    return `<article class="project-row" data-status="${row.status}" data-reveal>
       <span class="project-num" aria-hidden="true">${row.num}</span>
       <div class="project-id">
         <span class="project-type">${esc(row.type)}</span>
-        <h3 class="project-name"><a class="project-link" href="${r(row.page, row.hash)}">${esc(row.name)}</a></h3>
+        <h3 class="project-name"><a class="project-link" href="${href}"${externalAttrs}>${esc(row.name)}${externalNote}</a></h3>
         <p class="project-desc">${esc(row.desc)}</p>
       </div>
       <span class="project-field" data-label="${esc(dir.listHead[2])}">${esc(row.field)}</span>
       <span class="project-status" data-label="${esc(dir.listHead[3])}">${statusTag(t, row.status)}</span>
       <span class="project-arrow" aria-hidden="true">${arrowSvg()}</span>
-    </article>`).join('');
+    </article>`;
+  }).join('');
 
   const statusItems = t.statusKey.items.map((item, index) => `<li class="status-key-item" data-reveal>
       <span class="status-key-num" aria-hidden="true">0${index + 1}</span>

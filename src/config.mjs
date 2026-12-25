@@ -32,7 +32,7 @@ const resolvedSiteUrl = resolveSiteUrl(process.env.SITE_URL);
 export const SITE_URL = resolvedSiteUrl.url;
 export const SITE_URL_CONFIGURED = resolvedSiteUrl.configured;
 
-// Official external site of the RedAI-HQ studio.
+// RedAI-Web: public alpha website of the RedAI-HQ studio.
 export const REDAI_WEB_URL = 'https://redaiweb.duckdns.org/';
 
 export const LANGS = ['en', 'es'];

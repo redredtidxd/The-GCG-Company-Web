@@ -69,20 +69,20 @@ No production domain is configured yet.
 1. **Set the real origin.** When the domain is chosen, build with `SITE_URL=https://your-domain.example npm run build` (replace with the real domain; the `.example` value here is only a syntax example). This turns on canonical URLs, hreflang alternates, Open Graph URL and image, JSON-LD and `sitemap.xml`.
 2. **Contact.** Official contact channels are not announced. The contact page states this and shows no email address, phone number, office address, social account, form or placeholder value. When official channels exist, edit `contact` in `src/content/en.mjs` and `src/content/es.mjs`.
 3. **Update the mark only if it changes.** The GCG Monogram lives in `src/templates/marks.mjs`; icons and Open Graph cards are generated from it.
-4. **Update project stages only when confirmed.** Stage labels are plain content in both language files (`status` values: `active`, `development`, `planned`, `archived`).
+4. **Update project stages only when confirmed.** Stage labels are plain content in both language files (`status` values: `active`, `alpha`, `development`, `planned`, `archived`).
 5. **Confirm the copyright holder name.** The repository uses the name "The GCG Company" in the copyright notice. If a different legal entity or person must hold the copyright, confirm the exact legal name and update `RIGHTS.md`, `README.md` and the footer copyright text in both content files.
 
 ## Content rules kept by this build
 
 - The GCG Monogram is the current identity. No provisional, interim or concept wording is shown.
-- RedAI-HQ is the only studio marked active. Outnode AI is a substudio within RedAI-HQ, marked in development, with ownership stated as 50% RedAI-HQ and 50% CEO of Outnode AI.
+- RedAI-HQ is the only studio marked active. RedAI-Web is the studio's public alpha website: roleplay, chatbots and conversation with AI, with more in the future. It has the `Alpha` status, an entry in the project directory and a row in the RedAI-HQ ecosystem list. Outnode AI is a substudio within RedAI-HQ, marked in development, with ownership stated as 50% RedAI-HQ and 50% CEO of Outnode AI.
 - Nexus is described as the model structure of Outnode AI: N-Series (supermodels assembled from five or more models from other companies), U-Series (created from scratch at Outnode AI) and D-Series (derived from heavily modified external models). Work on Nexus v0.1 of the U-Series is stated as underway.
 - The N-Series list contains 14 models with the stages given in the brief: Existing, In creation or Listed. No capabilities, performance, benchmarks or release dates are claimed.
 - The group's focus is described as gradual across artificial intelligence, chatbots, games, series, films and books. No future division is announced as operating.
 - Gims.ai, GCG Studios and Provisional / Interim wording are removed and checked against the output.
 - No founding date, employee count, headquarters, testimonial, customer metric or company statistic is used.
 - The contact page states that official channels have not been announced. It shows no placeholder values, email address, phone number, social account or form.
-- RedAI-Web links to the existing public RedAI-HQ site in the header, footer and studios content.
+- RedAI-Web (`https://redaiweb.duckdns.org/`) is linked from the header, the footer, the RedAI-HQ ecosystem list and the project directory. External links open in a new tab.
 - The projects filter is real client-side filtering; it is hidden until JavaScript enables it.
 - All internal links point to generated pages.
 

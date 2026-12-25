@@ -26,6 +26,7 @@ export default {
 
   statusLabels: {
     active: 'Active',
+    alpha: 'Alpha',
     development: 'In development',
     planned: 'Planned',
     archived: 'Archived',
@@ -50,7 +51,7 @@ export default {
   meta: {
     home: {
       title: 'The GCG Company — Independent technology & creative group',
-      description: 'The GCG Company is an independent parent company for technology and creative studios and projects, including RedAI-HQ and Outnode AI.',
+      description: 'The GCG Company is an independent parent company for technology and creative studios and projects, including RedAI-HQ, its public alpha site RedAI-Web and Outnode AI.',
       ogLines: ['The company behind', 'the studios.']
     },
     about: {
@@ -60,7 +61,7 @@ export default {
     },
     studios: {
       title: 'Studio structure — The GCG Company',
-      description: 'The studio structure of The GCG Company: RedAI-HQ, its Outnode AI substudio, the Outnode Chat website and long-term fields of interest.',
+      description: 'The studio structure of The GCG Company: RedAI-HQ, its public alpha site RedAI-Web, the Outnode AI substudio, Outnode Chat and long-term fields of interest.',
       ogLines: ['One group.', 'Built step by step.']
     },
     outnodeAi: {
@@ -70,7 +71,7 @@ export default {
     },
     projects: {
       title: 'Projects — The GCG Company',
-      description: 'A directory of The GCG Company’s studio, substudio and model projects, labelled Active, In development, Planned or Archived.',
+      description: 'A directory of The GCG Company’s studio, substudio and model projects, labelled Active, Alpha, In development, Planned or Archived.',
       ogLines: ['What exists today.', 'What comes next.']
     },
     contact: {
@@ -82,10 +83,11 @@ export default {
 
   statusKey: {
     label: 'Status key',
-    title: 'Four labels, <span class="em">plainly defined.</span>',
+    title: 'Five labels, <span class="em">plainly defined.</span>',
     note: 'Every studio, substudio and project on this site carries one of these labels. A label describes public stage only.',
     items: [
       { key: 'active', desc: 'Operating today within the group.' },
+      { key: 'alpha', desc: 'Public early version, available now. Features may change.' },
       { key: 'development', desc: 'Being built. Not announced as publicly available.' },
       { key: 'planned', desc: 'A future initiative. Not yet operational.' },
       { key: 'archived', desc: 'No longer active or maintained.' }
@@ -121,7 +123,7 @@ export default {
       rows: [
         {
           num: '01', mark: 'redai', name: 'RedAI-HQ', kind: 'Studio',
-          desc: 'The group’s technology and artificial intelligence studio. Home of the Outnode AI substudio and its Outnode Chat website.',
+          desc: 'The group’s technology and artificial intelligence studio. Home of RedAI-Web, public in alpha, and of the Outnode AI substudio and its Outnode Chat website.',
           status: 'active', page: 'studios', hash: 'redai-hq'
         },
         {
@@ -139,7 +141,7 @@ export default {
       items: [
         {
           num: '01', name: 'RedAI-HQ', status: 'active',
-          desc: 'The group’s technology and artificial intelligence studio, and the home of the Outnode AI substudio.',
+          desc: 'The group’s technology and artificial intelligence studio, and the home of RedAI-Web and the Outnode AI substudio.',
           page: 'studios', hash: 'redai-hq', linkLabel: 'View studio'
         },
         {
@@ -183,6 +185,7 @@ export default {
         { k: 'Focus', v: 'Technology, artificial intelligence, software and creative development' },
         { k: 'Active studio', v: 'RedAI-HQ' },
         { k: 'Substudio', v: 'Outnode AI (in development)' },
+        { k: 'Public alpha', v: 'RedAI-Web' },
         { k: 'Site languages', v: 'English · Español' }
       ]
     },
@@ -190,15 +193,15 @@ export default {
       label: 'Why we exist',
       statement: 'New ventures rarely fit an existing box. The group exists to give them a structure that does.',
       p1: 'Studios and projects in artificial intelligence, software and creative fields need different rhythms, names and ways of working. A single undifferentiated company would blur those differences. The GCG Company provides a permanent structure around them instead.',
-      p2: 'That structure keeps the parent identity clear while letting each unit build its own. It also makes the status of every project easy to state honestly: active, in development, planned or archived. Growth is gradual, across fields such as artificial intelligence, chatbots, games, series, films and books.'
+      p2: 'That structure keeps the parent identity clear while letting each unit build its own. It also makes the status of every project easy to state honestly: active, alpha, in development, planned or archived. Growth is gradual, across fields such as artificial intelligence, chatbots, games, series, films and books.'
     },
     operating: {
       label: 'How the group operates',
       title: 'Common direction.<br><span class="em">Separate identities.</span>',
       p1: 'The parent company holds the corporate identity, sets a common direction and coordinates the studios. Each studio and substudio keeps its own name, field and working culture.',
-      p2: 'RedAI-HQ already operates as the group’s technology and AI studio. Outnode AI is a substudio within RedAI-HQ, with ownership shared 50/50 between RedAI-HQ and the CEO of Outnode AI. Outnode Chat is the website of the Outnode AI substudio. Other divisions may join later, step by step.',
+      p2: 'RedAI-HQ already operates as the group’s technology and AI studio. Its website RedAI-Web is public in alpha: a site for roleplay, chatbots and conversation with AI, with more in the future. Outnode AI is a substudio within RedAI-HQ, with ownership shared 50/50 between RedAI-HQ and the CEO of Outnode AI. Outnode Chat is the website of the Outnode AI substudio. Other divisions may join later, step by step.',
       org: {
-        aria: 'Group structure: The GCG Company is the parent organization. RedAI-HQ is an active studio. Outnode AI is a substudio within RedAI-HQ, owned 50% by RedAI-HQ and 50% by the CEO of Outnode AI. Outnode Chat is the website of Outnode AI.',
+        aria: 'Group structure: The GCG Company is the parent organization. RedAI-HQ is an active studio. RedAI-Web is the public alpha website of RedAI-HQ. Outnode AI is a substudio within RedAI-HQ, owned 50% by RedAI-HQ and 50% by the CEO of Outnode AI. Outnode Chat is the website of Outnode AI.',
         parentTag: 'Parent organization',
         parentName: 'The GCG Company',
         parentRole: 'Direction · Identity · Coordination',
@@ -206,6 +209,7 @@ export default {
         activeName: 'RedAI-HQ',
         activeRole: 'Technology & artificial intelligence',
         children: [
+          { tag: 'Website', name: 'RedAI-Web', status: 'alpha' },
           { tag: 'Substudio', name: 'Outnode AI', status: 'development' },
           { tag: 'Website', name: 'Outnode Chat', status: 'development' }
         ],
@@ -224,7 +228,7 @@ export default {
     },
     next: [
       { kicker: 'Studio structure', title: 'See how the group is organized', page: 'studios' },
-      { kicker: 'Project directory', title: 'See what is active and in development', page: 'projects' }
+      { kicker: 'Project directory', title: 'See what is active, in alpha and in development', page: 'projects' }
     ]
   },
 
@@ -232,7 +236,7 @@ export default {
     head: {
       eyebrow: 'Studio structure / The GCG Company',
       title: 'The studio structure, <span class="em">as it stands.</span>',
-      lede: 'The GCG Company starts with one active studio, RedAI-HQ, and one substudio, Outnode AI. Outnode Chat is the substudio’s website. Other fields of interest may become future divisions; none is announced as an operating studio.'
+      lede: 'The GCG Company starts with one active studio, RedAI-HQ, and one substudio, Outnode AI. RedAI-Web, the studio’s website, is public in alpha. Outnode Chat is the substudio’s website. Other fields of interest may become future divisions; none is announced as an operating studio.'
     },
     anchors: {
       label: 'On this page',
@@ -246,17 +250,22 @@ export default {
       index: 'Studio',
       name: 'RedAI-HQ',
       tagline: 'Technology and artificial intelligence, organized as a studio.',
-      p1: 'RedAI-HQ is the group’s active technology and artificial intelligence studio. It brings together technology initiatives and services, and acts as the home of the group’s AI product work.',
+      p1: 'RedAI-HQ is the group’s active technology and artificial intelligence studio. It brings together technology initiatives and services, and acts as the home of the group’s AI product work. Its website RedAI-Web is public in alpha.',
       p2: 'Within RedAI-HQ, Outnode AI operates as a substudio. Its ownership is shared: 50% belongs to RedAI-HQ and 50% to the CEO of Outnode AI. Outnode Chat is the website of the Outnode AI substudio, not a separate initiative or project.',
       meta: [
         { k: 'Status', status: 'active' },
         { k: 'Area', v: 'Technology & artificial intelligence' },
         { k: 'Position', v: 'Studio within The GCG Company' }
       ],
-      initiativesTitle: 'Substudio in the RedAI-HQ ecosystem',
+      initiativesTitle: 'In the RedAI-HQ ecosystem',
       initiatives: [
         {
-          num: '01', mark: 'outnodeAi', name: 'Outnode AI', kind: 'Substudio',
+          num: '01', mark: 'redai', name: 'RedAI-Web', kind: 'Website',
+          desc: 'Public in alpha. A RedAI-HQ website for roleplay, chatbots and conversation with AI, with more in the future.',
+          status: 'alpha', external: true
+        },
+        {
+          num: '02', mark: 'outnodeAi', name: 'Outnode AI', kind: 'Substudio',
           desc: 'AI substudio developing the Nexus model families and the Outnode Chat website.',
           status: 'development', page: 'outnodeAi'
         }
@@ -399,13 +408,19 @@ export default {
           page: 'studios', hash: 'redai-hq', linkLabel: 'View studio'
         },
         {
-          num: '02', name: 'Outnode AI', type: 'Substudio', field: 'Artificial intelligence substudio',
+          num: '02', name: 'RedAI-Web', type: 'Website', field: 'Roleplay, chatbots & AI conversation',
+          status: 'alpha', external: true,
+          desc: 'Part of RedAI-HQ, RedAI-Web is public in alpha: a website for roleplay, chatbots and conversation with AI, with more in the future.',
+          linkLabel: 'Open RedAI-Web'
+        },
+        {
+          num: '03', name: 'Outnode AI', type: 'Substudio', field: 'Artificial intelligence substudio',
           status: 'development',
           desc: 'AI substudio within RedAI-HQ. It develops the Nexus model families and the Outnode Chat website.',
           page: 'outnodeAi', linkLabel: 'View Outnode AI'
         },
         {
-          num: '03', name: 'Nexus model families', type: 'Model portfolio', field: 'Artificial intelligence models',
+          num: '04', name: 'Nexus model families', type: 'Model portfolio', field: 'Artificial intelligence models',
           status: 'development',
           desc: 'N-Series, U-Series and D-Series. The N-Series list contains 14 models, and work is underway on Nexus v0.1.',
           page: 'outnodeAi', hash: 'series', linkLabel: 'View Nexus'

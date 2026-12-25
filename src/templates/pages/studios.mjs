@@ -17,19 +17,24 @@ export function renderStudios(ctx) {
     `<li><a class="anchor-link" href="${item.href}">${esc(item.label)}</a></li>`
   ).join('');
 
-  const initiativeRows = p.redai.initiatives.map((row) => `<a class="entity-row entity-row--initiative" href="${r(row.page)}" data-reveal>
+  const initiativeRows = p.redai.initiatives.map((row) => {
+    const href = row.external ? REDAI_WEB_URL : r(row.page, row.hash);
+    const externalAttrs = row.external ? ' target="_blank" rel="noopener noreferrer"' : '';
+    const externalNote = row.external ? `<span class="sr-only"> (${esc(t.ui.externalSite)})</span>` : '';
+    return `<a class="entity-row entity-row--initiative" href="${href}"${externalAttrs} data-reveal>
       <span class="entity-num" aria-hidden="true">${row.num}</span>
       <span class="entity-id">
         ${entityMark(row.mark)}
         <span class="entity-text">
-          <span class="entity-name">${esc(row.name)}</span>
+          <span class="entity-name">${esc(row.name)}${externalNote}</span>
           <span class="entity-kind">${esc(row.kind)}</span>
         </span>
       </span>
       <span class="entity-desc">${esc(row.desc)}</span>
       <span class="entity-status">${statusTag(t, row.status)}</span>
       <span class="entity-arrow" aria-hidden="true">${arrowSvg()}</span>
-    </a>`).join('');
+    </a>`;
+  }).join('');
 
   const areaRows = p.future.areas.map((area, index) => `<li class="area-row">
       <span class="area-num" aria-hidden="true">${String(index + 1).padStart(2, '0')}</span>
@@ -66,9 +71,6 @@ export function renderStudios(ctx) {
             <p>${esc(p.redai.p1)}</p>
             <p>${esc(p.redai.p2)}</p>
           </div>
-          <p class="studio-link-row" data-reveal>
-            <a class="text-link" href="${REDAI_WEB_URL}" target="_blank" rel="noopener noreferrer"><span>${esc(t.ui.redaiWeb)}</span>${arrowSvg()}<span class="sr-only"> (${esc(t.ui.externalSite)})</span></a>
-          </p>
           <div class="initiative-block">
             <h3 class="sub-head" data-reveal>${esc(p.redai.initiativesTitle)}</h3>
             <div class="entity-list entity-list--initiatives">${initiativeRows}</div>

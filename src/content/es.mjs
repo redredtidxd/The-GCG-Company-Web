@@ -26,6 +26,7 @@ export default {
 
   statusLabels: {
     active: 'Activo',
+    alpha: 'Alpha',
     development: 'En desarrollo',
     planned: 'Planificado',
     archived: 'Archivado',
@@ -50,7 +51,7 @@ export default {
   meta: {
     home: {
       title: 'The GCG Company — Grupo independiente de tecnología y creatividad',
-      description: 'The GCG Company es una compañía matriz independiente para estudios y proyectos de tecnología y creatividad, como RedAI-HQ y Outnode AI.',
+      description: 'The GCG Company es una compañía matriz independiente para estudios y proyectos de tecnología y creatividad, como RedAI-HQ, su web pública en alpha RedAI-Web y Outnode AI.',
       ogLines: ['La empresa detrás', 'de los estudios.']
     },
     about: {
@@ -60,7 +61,7 @@ export default {
     },
     studios: {
       title: 'Estructura de estudios — The GCG Company',
-      description: 'La estructura de estudios de The GCG Company: RedAI-HQ, su subestudio Outnode AI, la web Outnode Chat y campos de interés a largo plazo.',
+      description: 'La estructura de estudios de The GCG Company: RedAI-HQ, su web pública en alpha RedAI-Web, el subestudio Outnode AI, Outnode Chat y campos de interés a largo plazo.',
       ogLines: ['Un grupo.', 'Construido paso a paso.']
     },
     outnodeAi: {
@@ -70,7 +71,7 @@ export default {
     },
     projects: {
       title: 'Proyectos — The GCG Company',
-      description: 'Directorio de estudios, subestudios y proyectos de modelos de The GCG Company, con estados claros: Activo, En desarrollo, Planificado o Archivado.',
+      description: 'Directorio de estudios, subestudios y proyectos de modelos de The GCG Company, con estados claros: Activo, Alpha, En desarrollo, Planificado o Archivado.',
       ogLines: ['Lo que existe hoy.', 'Lo que viene después.']
     },
     contact: {
@@ -82,10 +83,11 @@ export default {
 
   statusKey: {
     label: 'Clave de estados',
-    title: 'Cuatro etiquetas, <span class="em">definidas con claridad.</span>',
+    title: 'Cinco etiquetas, <span class="em">definidas con claridad.</span>',
     note: 'Cada estudio, subestudio y proyecto de este sitio lleva una de estas etiquetas. La etiqueta describe únicamente su etapa pública.',
     items: [
       { key: 'active', desc: 'Operativo hoy dentro del grupo.' },
+      { key: 'alpha', desc: 'Versión pública temprana, disponible ahora. Las funciones pueden cambiar.' },
       { key: 'development', desc: 'En construcción. Sin disponibilidad pública anunciada.' },
       { key: 'planned', desc: 'Iniciativa futura. Aún no operativa.' },
       { key: 'archived', desc: 'Ya no está activo ni se mantiene.' }
@@ -121,7 +123,7 @@ export default {
       rows: [
         {
           num: '01', mark: 'redai', name: 'RedAI-HQ', kind: 'Estudio',
-          desc: 'El estudio de tecnología e inteligencia artificial del grupo. Sede del subestudio Outnode AI y de su web Outnode Chat.',
+          desc: 'El estudio de tecnología e inteligencia artificial del grupo. Sede de RedAI-Web, pública en alpha, y del subestudio Outnode AI y de su web Outnode Chat.',
           status: 'active', page: 'studios', hash: 'redai-hq'
         },
         {
@@ -139,7 +141,7 @@ export default {
       items: [
         {
           num: '01', name: 'RedAI-HQ', status: 'active',
-          desc: 'El estudio de tecnología e inteligencia artificial del grupo y la sede del subestudio Outnode AI.',
+          desc: 'El estudio de tecnología e inteligencia artificial del grupo y la sede de RedAI-Web y del subestudio Outnode AI.',
           page: 'studios', hash: 'redai-hq', linkLabel: 'Ver estudio'
         },
         {
@@ -183,6 +185,7 @@ export default {
         { k: 'Enfoque', v: 'Tecnología, inteligencia artificial, software y desarrollo creativo' },
         { k: 'Estudio activo', v: 'RedAI-HQ' },
         { k: 'Subestudio', v: 'Outnode AI (en desarrollo)' },
+        { k: 'Alpha pública', v: 'RedAI-Web' },
         { k: 'Idiomas del sitio', v: 'Inglés · Español' }
       ]
     },
@@ -190,15 +193,15 @@ export default {
       label: 'Por qué existimos',
       statement: 'Las iniciativas nuevas rara vez encajan en un molde existente. El grupo existe para darles una estructura que sí encaje.',
       p1: 'Los estudios y proyectos de inteligencia artificial, software y ámbitos creativos necesitan ritmos, nombres y formas de trabajar diferentes. Una única empresa indiferenciada difuminaría esas diferencias. The GCG Company les ofrece una estructura permanente a su alrededor.',
-      p2: 'Esa estructura mantiene clara la identidad matriz y permite que cada unidad construya la suya. También hace más fácil declarar con honestidad el estado de cada proyecto: activo, en desarrollo, planificado o archivado. El crecimiento es gradual, en campos como la inteligencia artificial, los chatbots, los juegos, las series, las películas y los libros.'
+      p2: 'Esa estructura mantiene clara la identidad matriz y permite que cada unidad construya la suya. También hace más fácil declarar con honestidad el estado de cada proyecto: activo, alpha, en desarrollo, planificado o archivado. El crecimiento es gradual, en campos como la inteligencia artificial, los chatbots, los juegos, las series, las películas y los libros.'
     },
     operating: {
       label: 'Cómo funciona el grupo',
       title: 'Dirección común.<br><span class="em">Identidades propias.</span>',
       p1: 'La compañía matriz sostiene la identidad corporativa, marca una dirección común y coordina a los estudios. Cada estudio y subestudio conserva su nombre, su ámbito y su cultura de trabajo.',
-      p2: 'RedAI-HQ ya opera como el estudio de tecnología e inteligencia artificial del grupo. Outnode AI es un subestudio dentro de RedAI-HQ, con una propiedad compartida al 50% entre RedAI-HQ y el CEO de Outnode AI. Outnode Chat es la web del subestudio Outnode AI. Otras divisiones podrán incorporarse más adelante, paso a paso.',
+      p2: 'RedAI-HQ ya opera como el estudio de tecnología e inteligencia artificial del grupo. Su web RedAI-Web es pública en alpha: un sitio de roleplay, chatbots y conversación con IA, y más en el futuro. Outnode AI es un subestudio dentro de RedAI-HQ, con una propiedad compartida al 50% entre RedAI-HQ y el CEO de Outnode AI. Outnode Chat es la web del subestudio Outnode AI. Otras divisiones podrán incorporarse más adelante, paso a paso.',
       org: {
-        aria: 'Estructura del grupo: The GCG Company es la organización matriz. RedAI-HQ es un estudio activo. Outnode AI es un subestudio dentro de RedAI-HQ, propiedad al 50% de RedAI-HQ y al 50% del CEO de Outnode AI. Outnode Chat es la web de Outnode AI.',
+        aria: 'Estructura del grupo: The GCG Company es la organización matriz. RedAI-HQ es un estudio activo. RedAI-Web es la web pública en alpha de RedAI-HQ. Outnode AI es un subestudio dentro de RedAI-HQ, propiedad al 50% de RedAI-HQ y al 50% del CEO de Outnode AI. Outnode Chat es la web de Outnode AI.',
         parentTag: 'Organización matriz',
         parentName: 'The GCG Company',
         parentRole: 'Dirección · Identidad · Coordinación',
@@ -206,6 +209,7 @@ export default {
         activeName: 'RedAI-HQ',
         activeRole: 'Tecnología e inteligencia artificial',
         children: [
+          { tag: 'Web', name: 'RedAI-Web', status: 'alpha' },
           { tag: 'Subestudio', name: 'Outnode AI', status: 'development' },
           { tag: 'Web', name: 'Outnode Chat', status: 'development' }
         ],
@@ -224,7 +228,7 @@ export default {
     },
     next: [
       { kicker: 'Estructura de estudios', title: 'Mira cómo se organiza el grupo', page: 'studios' },
-      { kicker: 'Directorio de proyectos', title: 'Mira qué está activo y en desarrollo', page: 'projects' }
+      { kicker: 'Directorio de proyectos', title: 'Mira qué está activo, en alpha y en desarrollo', page: 'projects' }
     ]
   },
 
@@ -232,7 +236,7 @@ export default {
     head: {
       eyebrow: 'Estructura de estudios / The GCG Company',
       title: 'La estructura de estudios, <span class="em">tal como está.</span>',
-      lede: 'The GCG Company empieza con un estudio activo, RedAI-HQ, y un subestudio, Outnode AI. Outnode Chat es la web del subestudio. Otros campos de interés podrán convertirse en futuras divisiones; ninguna se anuncia como estudio operativo.'
+      lede: 'The GCG Company empieza con un estudio activo, RedAI-HQ, y un subestudio, Outnode AI. RedAI-Web, la web del estudio, es pública en alpha. Outnode Chat es la web del subestudio. Otros campos de interés podrán convertirse en futuras divisiones; ninguna se anuncia como estudio operativo.'
     },
     anchors: {
       label: 'En esta página',
@@ -246,17 +250,22 @@ export default {
       index: 'Estudio',
       name: 'RedAI-HQ',
       tagline: 'Tecnología e inteligencia artificial, organizadas como estudio.',
-      p1: 'RedAI-HQ es el estudio activo de tecnología e inteligencia artificial del grupo. Reúne iniciativas y servicios tecnológicos y actúa como sede del trabajo de producto de IA del grupo.',
+      p1: 'RedAI-HQ es el estudio activo de tecnología e inteligencia artificial del grupo. Reúne iniciativas y servicios tecnológicos y actúa como sede del trabajo de producto de IA del grupo. Su web RedAI-Web es pública en alpha.',
       p2: 'Dentro de RedAI-HQ, Outnode AI opera como subestudio. Su propiedad es compartida: el 50% pertenece a RedAI-HQ y el 50% al CEO de Outnode AI. Outnode Chat es la web del subestudio Outnode AI, no una iniciativa ni un proyecto separado.',
       meta: [
         { k: 'Estado', status: 'active' },
         { k: 'Ámbito', v: 'Tecnología e inteligencia artificial' },
         { k: 'Posición', v: 'Estudio dentro de The GCG Company' }
       ],
-      initiativesTitle: 'Subestudio en el ecosistema RedAI-HQ',
+      initiativesTitle: 'En el ecosistema RedAI-HQ',
       initiatives: [
         {
-          num: '01', mark: 'outnodeAi', name: 'Outnode AI', kind: 'Subestudio',
+          num: '01', mark: 'redai', name: 'RedAI-Web', kind: 'Web',
+          desc: 'Pública en alpha. Una web de RedAI-HQ para roleplay, chatbots y conversación con IA, y más en el futuro.',
+          status: 'alpha', external: true
+        },
+        {
+          num: '02', mark: 'outnodeAi', name: 'Outnode AI', kind: 'Subestudio',
           desc: 'Subestudio de IA que desarrolla las familias de modelos Nexus y la web Outnode Chat.',
           status: 'development', page: 'outnodeAi'
         }
@@ -399,13 +408,19 @@ export default {
           page: 'studios', hash: 'redai-hq', linkLabel: 'Ver estudio'
         },
         {
-          num: '02', name: 'Outnode AI', type: 'Subestudio', field: 'Subestudio de inteligencia artificial',
+          num: '02', name: 'RedAI-Web', type: 'Web', field: 'Roleplay, chatbots y conversación con IA',
+          status: 'alpha', external: true,
+          desc: 'Parte de RedAI-HQ, RedAI-Web es pública en alpha: una web de roleplay, chatbots y conversación con IA, y más en el futuro.',
+          linkLabel: 'Abrir RedAI-Web'
+        },
+        {
+          num: '03', name: 'Outnode AI', type: 'Subestudio', field: 'Subestudio de inteligencia artificial',
           status: 'development',
           desc: 'Subestudio de IA dentro de RedAI-HQ. Desarrolla las familias de modelos Nexus y la web Outnode Chat.',
           page: 'outnodeAi', linkLabel: 'Ver Outnode AI'
         },
         {
-          num: '03', name: 'Familias de modelos Nexus', type: 'Cartera de modelos', field: 'Modelos de inteligencia artificial',
+          num: '04', name: 'Familias de modelos Nexus', type: 'Cartera de modelos', field: 'Modelos de inteligencia artificial',
           status: 'development',
           desc: 'N-Series, U-Series y D-Series. La lista N-Series contiene 14 modelos y se trabaja en Nexus v0.1.',
           page: 'outnodeAi', hash: 'series', linkLabel: 'Ver Nexus'

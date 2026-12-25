@@ -476,6 +476,15 @@ p {
   background: var(--accent-bright);
 }
 
+.status--alpha {
+  border-color: var(--accent-strong);
+  color: var(--ink);
+}
+
+.status--alpha::before {
+  background: var(--accent);
+}
+
 .status--development::before {
   background: var(--accent);
 }
@@ -509,6 +518,14 @@ p {
 
 .surface-ink .status--active::before {
   background: var(--accent);
+}
+
+.surface-ink .status--alpha {
+  border-color: var(--accent-bright);
+}
+
+.surface-ink .status--alpha::before {
+  background: var(--accent-bright);
 }
 
 .surface-ink .status--development::before {

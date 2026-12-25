@@ -5,7 +5,7 @@ This repository holds the source of The GCG Company website. It is publicly view
 ## Ground rules
 
 - Do not invent company facts: no founding dates, staff, offices, clients, partnerships, emails, phone numbers, metrics, benchmarks, release dates or testimonials.
-- Keep the difference between active, in-development, planned and archived work. Status labels come from `statusLabels` in both content files.
+- Keep the difference between active, public alpha, in-development, planned and archived work. Status labels come from `statusLabels` in both content files.
 - Do not add a claim that the company has not confirmed.
 - Keep English and Spanish in sync. `src/content/en.mjs` and `src/content/es.mjs` have the same shape and the same facts.
 - Preserve the GCG Monogram and the light/dark palette unless the owner approves a brand change.

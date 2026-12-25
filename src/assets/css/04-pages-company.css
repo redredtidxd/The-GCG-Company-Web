@@ -636,12 +636,8 @@
   margin-bottom: 22px;
 }
 
-.studio-link-row {
-  margin-bottom: clamp(32px, 5vw, 56px);
-}
-
 .initiative-block {
-  margin-top: 8px;
+  margin-top: clamp(28px, 4vw, 44px);
 }
 
 /* ---------- Studios: future divisions ---------- */
@@ -717,7 +713,7 @@
 /* ---------- Status key (Studios & Projects) ---------- */
 .status-key-list {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(5, minmax(0, 1fr));
   border-top: 1px solid var(--paper-line-strong);
   border-bottom: 1px solid var(--paper-line);
 }
