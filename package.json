@@ -1,0 +1,22 @@
+{
+  "name": "the-gcg-company",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "preview": "node scripts/serve.mjs",
+    "start": "npm run build && node scripts/serve.mjs",
+    "check": "node scripts/check.mjs"
+  },
+  "license": "UNLICENSED",
+  "description": "Bilingual corporate website for The GCG Company.",
+  "devDependencies": {
+    "@fontsource-variable/archivo": "^5.3.1",
+    "@fontsource-variable/source-serif-4": "^5.3.2",
+    "@fontsource/ibm-plex-mono": "^5.3.2",
+    "sharp": "^0.35.6"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=18"
+  }
+}
